@@ -11,10 +11,10 @@
 <br/>
 
 <!-- Social Badges -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/islem-gouicem)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/islem-gouicem-12ab5b2a3/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:islem.gouicem@ensia.edu.dz)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://islemgouicem.dev)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/islemgouicem)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://islem-gouicem.netlify.app/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/islemgouicem)
 
 <br/>
 
@@ -32,67 +32,12 @@ class IslemGouicem:
     role        = "AI Engineering Student"
     school      = "ENSIA — École Nationale Supérieure d'Informatique, Algeria"
     year        = "3rd Year (2025–2026)"
-    focus       = ["Machine Learning", "Deep Learning", "Computer Vision", "AI for Sustainability"]
-    building    = "Algreenia — AI-powered afforestation & green impact platform"
+    focus       = ["Machine Learning", "Deep Learning", "Computer Vision", "Agentic AI"]
     goal        = "Build AI systems that matter. Launch startups that scale."
-    currently   = "Researching tree detection models + building impactful AI pipelines"
-    open_to     = ["Research internships", "ML collaborations", "Open source projects"]
+    open_to     = ["Research internships", "ML collaborations", "Open source projects", "Freelancing"]
 ```
 
 > *"I don't just study AI — I build with it. Every model I train, every system I architect, is a step toward AI that genuinely changes the world."*
-
----
-
-## 🚀 Featured Project — Algreenia
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:134e4a,100:065f46&height=3&width=100%" width="80%"/>
-
-</div>
-
-<table>
-<tr>
-<td width="60%">
-
-### 🌳 Algreenia — AI-Powered Afforestation Platform
-
-An end-to-end AI system designed to fight desertification and accelerate afforestation efforts across Algeria and beyond.
-
-**Core AI/ML Features:**
-- 🛰️ **Tree Detection** — Computer vision models for satellite/drone imagery analysis
-- 🌱 **Species Recommendation** — ML-based engine matching species to soil, climate & terrain data
-- 💧 **Smart Irrigation Tracking** — Sensor-integrated irrigation optimization pipelines
-- 📊 **Impact Analytics** — Real-time dashboards measuring CO₂ sequestration, survival rates & biodiversity
-
-**Why it matters:**
-Algeria loses thousands of hectares to desertification each year. Algreenia turns data into action — making afforestation intelligent, scalable, and measurable.
-
-</td>
-<td width="40%" align="center">
-
-<br/>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-<br/>
-
-[![Algreenia Repo](https://img.shields.io/badge/View%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/islemgouicem/algreenia)
-
-<br/>
-
-> 🏆 *AI for Climate — Built at ENSIA*
-
-</td>
-</tr>
-</table>
-
 ---
 
 ## 🛠️ Tech Stack
@@ -138,13 +83,6 @@ Algeria loses thousands of hectares to desertification each year. Algreenia turn
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=islemgouicem&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=4FC3F7&icon_color=4FC3F7&text_color=c9d1d9"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=islemgouicem&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4FC3F7&text_color=c9d1d9&langs_count=8"/>
-
-</div>
-
-<div align="center">
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=islemgouicem&theme=tokyonight&hide_border=true&background=0d1117&ring=4FC3F7&fire=FF6B6B&currStreakLabel=4FC3F7" />
 
 </div>
@@ -154,18 +92,6 @@ Algeria loses thousands of hectares to desertification each year. Algreenia turn
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=islemgouicem&bg_color=0d1117&color=4FC3F7&line=4FC3F7&point=ffffff&area=true&hide_border=true" width="95%"/>
 
 </div>
-
----
-
-## 🎯 What I'm Working On
-
-| Area | Focus |
-|------|-------|
-| 🔬 **Research** | Tree detection with satellite imagery using YOLO & segmentation models |
-| 🏗️ **Building** | Scalable AI pipelines for environmental monitoring |
-| 📚 **Learning** | Transformers for vision, reinforcement learning, MLOps |
-| 🌍 **Exploring** | AI for climate tech & sustainable development goals |
-| 🚀 **Launching** | Algreenia MVP — targeting Algerian reforestation programs |
 
 ---
 
@@ -189,7 +115,7 @@ Algeria loses thousands of hectares to desertification each year. Algreenia turn
 
 I'm always open to research collaborations, ML discussions, open source contributions, or just geeking out about AI.
 
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/islem-gouicem)
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/islem-gouicem-12ab5b2a3/)
 [![Email](https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:islem.gouicem@ensia.edu.dz)
 
 </div>
